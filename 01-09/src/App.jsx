@@ -14,6 +14,8 @@ export default function App() {
           </Link>
         </p>
 
+        <h2> A kereses CTRL + F-el működik</h2>
+
         <Routes>
           <Route path="/receptek" element={<Receptek />} />
         </Routes>
